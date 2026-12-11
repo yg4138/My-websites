@@ -1,0 +1,53 @@
+@font-face {
+  font-family:tenada ;
+  src: url(../fonts/tenada/Tenada.ttf);
+}
+
+.col-4, .col-6, .col-12{
+    border : solid 1px white
+}
+
+#logo{
+    font-family:tenada ;
+    font-size: 26pt;
+}
+
+.customLearnBtn{
+    background-color:  #003566ff;
+    border-color:  #003566ff;
+}
+
+.customLearnBtn:hover{
+    color: #003566ff;
+    background-color: white;
+}
+
+.customCardTextHeight{
+    min-height: 120px;
+}
+
+footer{
+    min-height: 25vh;
+}
+
+footer a:link{
+    font-size: 24pt;
+    margin: 20pt;
+    color: #003566ff;
+}
+
+footer a:visited{
+    color: #ffc300ff;
+}
+.marginBottom{
+    margin-bottom: 100px;
+}
+
+.suggestedAmountBtn{
+    width: 100px;
+    margin: 40px;
+}
+
+.customDonateBtn{
+    width: 150px;
+}

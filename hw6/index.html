@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaveEarth - Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+    
+</head>
+<body>
+
+    <div class="container">
+        <header class="row">
+            <div class="col-12">
+                <!--Nav Starts Here-->
+                <nav class="navbar md:navbar-expand bg-1">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" id="logo" href="index.html">SaveEarth</a>
+                        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                        </button>
+                        <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                            <div class="drawer-header">
+                              <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                            </div>
+                            <div class="drawer-body mb-2 md:mb-0">
+                                <ul class="nav navbar-nav me-auto">
+                                <li class="nav-item">
+                                  <a class="nav-link active" aria-current="page" href="donate.html">Contribute</a>
+                                </li>
+                                <li class="nav-item">
+                                  <a class="nav-link" href="learn.html">Learn</a>
+                                </li>
+                                <li class="nav-item">
+                                  <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                                    Issues
+                                  </button>
+                                  <div class="menu">
+                                    <a class="menu-item" href="learn.html#fire">Forest Fires</a>
+                                    <a class="menu-item" href="learn.html#air">Air Pollution</a>
+                                    <a class="menu-item" href="learn.html#ocean">Ocean Pollutioin</a>
+                                  </div>
+                                </li>
+                                </ul>
+                                <a href="donate.html">
+                                    <button type="button" class="btn-solid theme-secondary">Donate Now</button>
+                                </a>
+                                
+                            </div>
+                        </dialog>
+                    </div>
+                </nav>
+                <!--Nav Ends Here-->
+            </div>
+        </header>
+        <div class="row marginBottom" id="hero">
+            <div class="col-12">
+                <!--Hero starts here-->
+                <div id="carouselExample" class="carousel carousel-overlay slide">
+                    <div class="carousel-inner rounded-5">
+                        <div class="carousel-item active">
+                        <img src="img/Forest fire.jpg" class="d-block w-100" alt="Forest Fire image">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/Ocean pollution.jpg" class="d-block w-100" alt="Ocean Pollution image">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/Air Pollution.jpg" class="d-block w-100" alt="Air Pollution image">
+                        </div>
+                    </div>
+                    <div class="carousel-overlay-controls">
+                        <div>
+                            <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+                </div>
+                <!--Here ends here-->
+            </div>
+        </div>
+        <div class="row marginBottom" id="issues">
+            <div class="col-4 d-flex justify-content-center">
+                <section class="card" style="max-width: 320px">
+                    <img src="img/Forest fire.jpg" class="card-img-top" alt="Forest Fire image">
+                    <div class="card-body">
+                        <h4 class="card-title">Forest Fire</h4>
+                        <p class="card-text customCardTextHeight">Forest fires destroy forests and animal homes. They release lots of carbon dioxide and smoke, making air quality worse. Many wildfires start from human carelessness or hot, dry weather. They speed up global warming and take nature a very long time to recover.</p>
+                        <a href="learn.html#fire" class="btn-solid theme-primary customLearnBtn">Learn More</a>
+                    </div>
+                </section>
+            </div>
+            <div class="col-4 d-flex justify-content-center">
+                <section class="card" style="max-width: 320px">
+                    <img src="img/Ocean pollution.jpg" class="card-img-top" alt="Ocean Pollution image ">
+                    <div class="card-body">
+                        <h4 class="card-title">Ocean Pollution</h4>
+                        <p class="card-text customCardTextHeight">Plastic waste and dirty chemicals flow into the ocean every day. Sea animals may eat plastic or get trapped in rubbish. Ocean pollution breaks marine ecosystems, harms coral reefs and threatens our food sources.</p>
+                        <a href="learn.html#ocean" class="btn-solid theme-primary customLearnBtn">Learn More</a>
+                    </div>
+                </section>
+            </div>
+            <div class="col-4 d-flex justify-content-center">
+                <section class="card" style="max-width: 320px">
+                    <img src="img/Air Pollution.jpg" class="card-img-top" alt="Air Pollution image">
+                    <div class="card-body">
+                        <h4 class="card-title">Air Pollution</h4>
+                        <p class="card-text customCardTextHeight">Air pollution includes harmful smoke and tiny particles from cars, factories and burning fuels. It causes breathing illnesses for people and animals. It also forms smog and makes climate change more serious.</p>
+                        <a href="learn.html#air" class="btn-solid theme-primary customLearnBtn">Learn More</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <div class="row marginBottom">
+            <div class="col-6">
+                <h2>The Serious Impacts of Pollution</h2>
+                <p>Forest fires, ocean pollution and air pollution are damaging our planet at an alarming rate. Wildfires burn forests and release massive amounts of smoke and carbon. Plastic and toxic waste choke the oceans and hurt sea creatures. Dirty air from cars and factories causes health problems for people and animals. These issues do not just harm nature, they speed up climate change and threaten the future of all living things on Earth.</p>
+            </div>
+            <div class="col-6">
+                <h2>Take Action for Our Planet</h2>
+                <p>Everyone can help make a difference to protect our environment. We can reduce single-use plastic, save electricity, choose greener ways to travel and avoid actions that start wildfires. Small, daily choices add up. If we work together, we can slow pollution, protect forests and oceans, and leave a healthier planet for the next generation.</p>
+            </div>
+        </div>
+        <footer class="row">
+            <div class="col-12 d-flex justify-content-center align-items-center">
+                <a href="https://www.facebook.com" target="_blank">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com" target="_blank">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://www.youtube.com" target="_blank">
+                    <i class="bi bi-youtube"></i>
+                </a>
+                <a href="https://www.linkedin.com" target="_blank">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+            </div>
+        </footer>
+
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+</body>
+</html>
